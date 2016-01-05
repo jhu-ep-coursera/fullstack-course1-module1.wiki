@@ -11,6 +11,7 @@
 This are the basic command to use vi editor:
 
 **Create/edit a file:** vi filename
+
 If the filename exists, you will be editing the file if not, it will create a new file
 
 **Moving arround:**
