@@ -3,7 +3,3 @@ Welcome to the Coursera - Ruby on Rails Introduction Course Fullstack Course 1 M
 ## **General FAQs**
 
 * [Installing Phantom JS in OSX El Capitan](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Installing-Phantom-JS-in-OSX-El-Capitan)
-
-
-
-***
