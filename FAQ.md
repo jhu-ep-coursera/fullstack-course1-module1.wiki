@@ -17,23 +17,23 @@ If the filename exists, you will be editing the file if not, it will create a ne
 **Moving arround:**
 Vi works in two modes: command mode and insert mode. Command mode allows you to move arround.
 
-To enter text, in command mode, type the command i and you will be able to type text.
+To enter text, in command mode, type the command **i** and you will be able to type text.
 
-To exit insert mode, press "Esc" button
+To exit insert mode, press "**Esc**" button
 
 **To save a file:**
 
-In command mode, type :w press enter
+In command mode, type **:w** press enter
 
 This will save the edits to the file but will not colse vi
 
 **Quit vi:**
 
-In command mode, type :q 
+In command mode, type **:q** 
 
 You will be prompt if you want to save the file before quitting, press Y/N
 
-If you want to quit without saving, in command mode, type :q!
+If you want to quit without saving, in command mode, type **:q!**
 
 **Aditional references:**
 
