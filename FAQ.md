@@ -8,25 +8,26 @@
 ***
 ### How to write, save and quit with vi editor
 
-This are the basic command to use vi editor
-Create/edit a file: vi <file name>
+This are the basic command to use vi editor:
+
+**Create/edit a file:** vi <file name>
 If the file name exists, you will be editing the file if not, it will create a new file
 
-Moving arround:
+**Moving arround:**
 Vi works in two modes: command mode and insert mode. Command mode allows you to move arround.
 To enter text, in command mode, type the command i and you will be able to type text.
 To exit insert mode, press <Esc> button
 
-To save a file:
+**To save a file:**
 In command mode, type :w <enter>
 This will save the edits to the file but will not colse vi
 
-Quit vi
+**Quit vi:**
 In command mode, type :q 
 You will be prompt if you want to save the file before quitting, press Y/N
 If you want to quit without saving, in command mode, type :q!
 
-Aditional references:
+**Aditional references:**
 [Vi Cheat Sheet](http://www.lagmonster.org/docs/vi.html)
 [How to use vi Editor](https://www.washington.edu/computing/unix/vi.html)
 ***
