@@ -1,6 +1,6 @@
 ## General FAQs
 
-* [Installing Phantom JS in OSX El Capitan](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Installing-Phantom-JS-in-OSX-El-Capitan/_edit#installing-phantom-js-in-osx-el-capitan)
+* [Installing Phantom JS in OSX El Capitan](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/FAQ#installing-phantom-js-in-osx-el-capitan)
 
 
 
