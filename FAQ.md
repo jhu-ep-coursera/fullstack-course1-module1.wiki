@@ -10,16 +10,16 @@
 
 This are the basic command to use vi editor:
 
-**Create/edit a file:** vi <file name>
-If the file name exists, you will be editing the file if not, it will create a new file
+**Create/edit a file:** vi filename
+If the filename exists, you will be editing the file if not, it will create a new file
 
 **Moving arround:**
 Vi works in two modes: command mode and insert mode. Command mode allows you to move arround.
 To enter text, in command mode, type the command i and you will be able to type text.
-To exit insert mode, press <Esc> button
+To exit insert mode, press "Esc" button
 
 **To save a file:**
-In command mode, type :w <enter>
+In command mode, type :w press enter
 This will save the edits to the file but will not colse vi
 
 **Quit vi:**
