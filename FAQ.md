@@ -1,3 +1,11 @@
+## General FAQs
+
+* [Installing Phantom JS in OSX El Capitan](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Installing-Phantom-JS-in-OSX-El-Capitan/_edit#installing-phantom-js-in-osx-el-capitan)
+
+
+
+***
+### Installing Phantom JS in OSX El Capitan
 I have Apple OS X - El Capitan and I did the following and looks like it's working:
 
 sudo npm -g install phantomjs2
