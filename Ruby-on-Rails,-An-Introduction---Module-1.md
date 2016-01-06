@@ -5,6 +5,7 @@
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
 * [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)
 
+
 #### Write, save and quit using vi editor
 
 **Create/edit a file:**  
