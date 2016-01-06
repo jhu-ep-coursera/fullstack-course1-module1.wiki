@@ -1,16 +1,16 @@
-# Installation
+# FAQs
 
 ## OSX and Linux
-* [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
-* [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)   
+* [How to write, save and quit using vi editor?](#how-to-write-save-and-quit-using-vi-editor)
+* [How to install PhantomJS on OSX El Capitan?](#how-to-install-phantomjs-on-osx-el-capitan)   
 
 ## Windows
-* ["Rails update failed"](#rails-update-failed)
+* [What to do when getting the message "Rails update failed"](#what-to-do-when-getting-the-message-rails-update-failed)
 
 ### OSX and Linux
 -----------------
 
-#### Write, save and quit using vi editor
+#### How to write, save and quit using vi editor?
 
 **Create/edit a file:**  
 
@@ -46,7 +46,7 @@ You will be prompt with a message asking if you want to save the file before qui
 ***
 
 
-#### Installing PhantomJS on OSX El Capitan
+#### How to install PhantomJS on OSX El Capitan?
 
 Install using NPM (Node Package Manager)
 
@@ -65,7 +65,7 @@ For more information about this issue and other solutions: https://github.com/Ho
 ### Windows
 -----------
 
-#### Rails Update Failed
+#### What to do when getting the message "Rails update failed"?
 
 If you encountered an error when trying to run `gem install rails -v 4.2.3`, it will be necessary to download the SSL certificate. 
 Instructions here:
