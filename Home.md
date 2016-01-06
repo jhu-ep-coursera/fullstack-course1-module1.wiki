@@ -63,7 +63,7 @@ For more information about this issue and other solutions: https://github.com/Ho
 ***
 
 ### Windows
--------
+-----------
 #### Q: What to do when Rails fails to update?
 **A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
