@@ -1,19 +1,16 @@
 # Installation
 
 ## OSX and Linux
-================
-
+----------------
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
 * [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)   
 
 ## Windows
-==========
-
+----------
 * ["Rails update failed"](#rails-update-failed)
-***
 
 ### OSX and Linux
-=================
+-----------------
 
 #### Write, save and quit using vi editor
 
@@ -68,7 +65,7 @@ For more information about this issue and other solutions: https://github.com/Ho
 
 
 ### Windows
-===========
+-----------
 
 #### Rails Update Failed
 
