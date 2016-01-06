@@ -7,7 +7,7 @@
 ## Windows
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
-* [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path?
+* [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path?)
 
 ### OSX
 -------
