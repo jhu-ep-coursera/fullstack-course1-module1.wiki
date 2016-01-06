@@ -9,7 +9,7 @@
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
 
-### OSX
+### OSX and Linux
 -------
 #### Q: How to write, save and quit using vi editor?
 **A:** Here are a few basic commands:
