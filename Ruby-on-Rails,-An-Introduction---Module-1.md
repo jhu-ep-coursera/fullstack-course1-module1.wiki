@@ -5,7 +5,7 @@
 * [How to install PhantomJS on OSX El Capitan?](#how-to-install-phantomjs-on-osx-el-capitan)   
 
 ## Windows
-* [What to do when getting the message "Rails update failed"](#what-to-do-when-getting-the-message-rails-update-failed)
+* [What to do when getting the message "Rails update failed"?](#what-to-do-when-getting-the-message-rails-update-failed)
 
 ### OSX and Linux
 -----------------
