@@ -1,4 +1,58 @@
-Welcome to the Coursera - Ruby on Rails Introduction Course Fullstack Course 1 Module 1.
+## Installation
 
-* [FAQ OSX and Linux Users](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/FAQ-OSX-and-Linux-Users)
-* [FAQ Windows Users](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/FAQ-Windows-Users)
+### OSX and Linux
+
+* [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
+* []()
+
+#### Write, save and quit using vi editor
+
+**Create/edit a file:**  
+
+```
+vi <filename>
+```
+
+If the filename exists, you will be editing the existing file; if not, it will create a new file
+
+**Moving arround:**
+Vi works in two modes: *command* mode and *insert* mode. *Command* mode allows you to move arround.
+
+To enter text, type the command `i` (for *insert*) and you will be able to type text.
+
+To exit *insert* mode, press **esc** key
+
+**To save a file:**
+
+In *command* mode, type `:w` press **enter**
+
+This will save the edits to the file but will not close vi
+
+**Quit vi:**
+
+In *command* mode, type `:q` 
+
+You will be prompt with a message asking if you want to save the file before quitting. Select **Y/N**
+
+**Aditional references:**
+
+[Vi Cheat Sheet](http://www.lagmonster.org/docs/vi.html)
+
+[How to use vi Editor](https://www.washington.edu/computing/unix/vi.html)
+***
+
+
+#### Installing PhantomJS in OSX El Capitan
+
+Install using NPM (Node Package Manager)
+
+```
+sudo npm install phantom phantomjs -g
+```
+
+If you do not have NodeJS: `brew install node`
+
+If you do not have NPM: `brew install npm`
+
+For more information about this issue and other solutions: https://github.com/Homebrew/homebrew/issues/44535
+***
