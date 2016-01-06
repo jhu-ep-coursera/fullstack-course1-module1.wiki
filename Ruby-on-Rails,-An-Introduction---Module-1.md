@@ -47,9 +47,9 @@ You will be prompt with a message asking if you want to save the file before qui
 ***
 
 
-#### How to install PhantomJS on OSX El Capitan?
+#### Q: How to install PhantomJS on OSX El Capitan?
 
-Install using NPM (Node Package Manager)
+**A:** Install using NPM (Node Package Manager)
 
 ```
 sudo npm install phantom phantomjs -g
@@ -66,8 +66,8 @@ For more information about this issue and other solutions: https://github.com/Ho
 ### Windows
 -----------
 
-#### What to do when getting the message "Rails update failed"?
+#### Q: What to do when getting the message "Rails update failed"?
 
-If you encountered an error when trying to run `gem install rails -v 4.2.3`, it will be necessary to download the SSL certificate. 
+**A:** If you encountered an error when trying to run `gem install rails -v 4.2.3`, it will be necessary to download the SSL certificate. 
 Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
