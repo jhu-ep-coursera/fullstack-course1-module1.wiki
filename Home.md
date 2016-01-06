@@ -88,7 +88,7 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 * Right click on the address bar and copy the address as text. If you extracted the files to `C`, for instance, the address will be `C:\phantomjs-2.0.0-windows\bin`
 * Click the Windows key and type "env". Select "Edit the system environment variables"
 * Click 'Environment Variables'
-* On "User variables for <your-username>, select "path", click "Edit..." and them click "Edit text..."
+* On "User variables for \<your-username\>, select "path", click "Edit..." and them click "Edit text..."
 * By the end of that line, add a **;** (semi-colon) and past the address of phantomjs
 * Restart your console
 * Open your console again and type `phantomjs -v` to see if everything is OK.
