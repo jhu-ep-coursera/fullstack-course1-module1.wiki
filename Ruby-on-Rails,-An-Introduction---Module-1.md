@@ -3,7 +3,7 @@
 ### OSX and Linux
 
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
-* []()
+* [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)
 
 #### Write, save and quit using vi editor
 
@@ -42,7 +42,7 @@ You will be prompt with a message asking if you want to save the file before qui
 ***
 
 
-#### Installing PhantomJS in OSX El Capitan
+#### Installing PhantomJS on OSX El Capitan
 
 Install using NPM (Node Package Manager)
 
