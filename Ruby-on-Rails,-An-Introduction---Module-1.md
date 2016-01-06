@@ -3,10 +3,17 @@
 ### OSX and Linux
 
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
-* [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)
+* [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)   
 
+### Windows
 
-#### Write, save and quit using vi editor
+* ["Rails update failed"](#rails-update-failed)
+
+***
+
+#### OSX and Linux
+
+##### Write, save and quit using vi editor
 
 **Create/edit a file:**  
 
@@ -38,12 +45,11 @@ You will be prompt with a message asking if you want to save the file before qui
 **Aditional references:**
 
 [Vi Cheat Sheet](http://www.lagmonster.org/docs/vi.html)
-
 [How to use vi Editor](https://www.washington.edu/computing/unix/vi.html)
 ***
 
 
-#### Installing PhantomJS on OSX El Capitan
+##### Installing PhantomJS on OSX El Capitan
 
 Install using NPM (Node Package Manager)
 
@@ -57,3 +63,11 @@ If you do not have NPM: `brew install npm`
 
 For more information about this issue and other solutions: https://github.com/Homebrew/homebrew/issues/44535
 ***
+
+
+#### Windows
+
+##### Rails Update Failed
+
+It is necessary to download the SSL certificate. Instructions here:
+[Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
