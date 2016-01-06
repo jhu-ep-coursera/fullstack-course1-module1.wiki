@@ -10,7 +10,8 @@
 ### OSX and Linux
 -----------------
 
-#### How to write, save and quit using vi editor?
+#### Q: How to write, save and quit using vi editor?
+**A:** Here it is a list of basic vi commands:
 
 **Create/edit a file:**  
 
