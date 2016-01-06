@@ -1,12 +1,10 @@
 # Installation
 
 ## OSX and Linux
-----------------
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
 * [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)   
 
 ## Windows
-----------
 * ["Rails update failed"](#rails-update-failed)
 
 ### OSX and Linux
