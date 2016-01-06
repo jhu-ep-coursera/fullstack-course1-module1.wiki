@@ -81,3 +81,15 @@ Then, run the command `bundle` to install the gem and **restart** Rails server
 
 More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors 
 ***
+
+#### Q: How to add PhantomJS to PATH?
+**A:** After downloading [PhantomJS](http://phantomjs.org/download.html), extract the files to a directory that you will remember. 
+* Open `phantomjs-2.0.0-windows` directory and navigate to `bin`, inside which you will find `phantomjs.exe`. 
+* Right click on the address bar and copy the address as text. If you extract the files to `C`, for instance, it will be `C:\phantomjs-2.0.0-windows\bin`
+* Click the Windows key and type "env". Select "Edit the system environment variables"
+* Click 'Environment Variables'
+* On "User variables for <your-username>, select "path", click "Edit..." and them click "Edit text..."
+* By the end of that line, add a **;** (semi-colon) and past the address of phantomjs
+* Restart your console
+* Open your console again and type `phantomjs -v` to see if everything is OK.
+* 
