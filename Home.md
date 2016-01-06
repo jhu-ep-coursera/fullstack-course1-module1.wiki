@@ -6,6 +6,7 @@
 
 ## Windows
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
+* [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 
 
 ### OSX
@@ -67,4 +68,16 @@ For more information about this issue and other solutions: https://github.com/Ho
 #### Q: What to do when Rails fails to update?
 **A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
+***
 
+#### Q: How to solve "No source of timezone data could be found" error?
+**A:** Add the following line to your `Gemfile`
+
+```
+gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
+``` 
+
+Then, run the command `bundle` to install the gem and **restart** Rails server
+
+More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors 
+***
