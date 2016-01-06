@@ -1,19 +1,21 @@
-## Installation
+# Installation
 
-### OSX and Linux
+## OSX and Linux
+================
 
 * [Write, save and quit using vi editor](#write-save-and-quit-using-vi-editor)
 * [Installing PhantomJS on OSX El Capitan](#installing-phantomjs-on-osx-el-capitan)   
 
-### Windows
+## Windows
+==========
 
 * ["Rails update failed"](#rails-update-failed)
-
 ***
 
-#### OSX and Linux
+### OSX and Linux
+=================
 
-##### Write, save and quit using vi editor
+#### Write, save and quit using vi editor
 
 **Create/edit a file:**  
 
@@ -49,7 +51,7 @@ You will be prompt with a message asking if you want to save the file before qui
 ***
 
 
-##### Installing PhantomJS on OSX El Capitan
+#### Installing PhantomJS on OSX El Capitan
 
 Install using NPM (Node Package Manager)
 
@@ -65,9 +67,10 @@ For more information about this issue and other solutions: https://github.com/Ho
 ***
 
 
-#### Windows
+### Windows
+===========
 
-##### Rails Update Failed
+#### Rails Update Failed
 
 It is necessary to download the SSL certificate. Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
