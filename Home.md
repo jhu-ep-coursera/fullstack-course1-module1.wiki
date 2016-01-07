@@ -57,8 +57,8 @@ You will be prompt with a message asking if you want to save the file before qui
 
 **A:** Install using NPM (Node Package Manager)
 
-```
-sudo npm install phantom phantomjs -g
+```bash
+npm install phantom phantomjs -g
 ```
 
 If you do not have NodeJS: `brew install node`
