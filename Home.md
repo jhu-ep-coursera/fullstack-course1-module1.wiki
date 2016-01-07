@@ -1,4 +1,4 @@
-# FAQs about installation processes
+# FAQs - Module 1
 
 ## OSX and Linux
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
