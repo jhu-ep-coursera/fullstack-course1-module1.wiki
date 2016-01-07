@@ -8,6 +8,7 @@
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
+* [How to fix the "TypeError" when starting Rails server?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
 
 ### OSX and Linux
 -------
@@ -92,3 +93,8 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 * By the end of that line, add a **;** (semi-colon) and past the address of phantomjs
 * Restart your console
 * Open your console again and type `phantomjs -v` to see if everything is OK.
+***
+
+#### Q: How to fix the "TypeError" when starting Rails server?
+**A:** There is an incompatibility between recent versions of the CoffeeScript gem and Windows 64 bit. To fix it, you need to download and install NodeJS: https://nodejs.org/en/download/
+After installing, you will need to restart the console.
