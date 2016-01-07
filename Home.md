@@ -4,6 +4,7 @@
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
 * [How to install PhantomJS on OSX El Capitan?](#q-how-to-install-phantomjs-on-osx-el-capitan)
 * [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating-railsgetting-git-to-work-mac)
+* How to install PhantomJS? (Linux)(#q-how-to-install-phantomjs-linux)
 
 ## Windows
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
@@ -80,6 +81,25 @@ sudo xcodebuild -license
 ```
 ***
 
+#### Q: How to install PhantomJS? (Linux)
+**A:** If the error is when adding PhantomJS to path, please check which version you downloaded.
+
+If it was 64 bit:
+```
+export PHANTOM_JS="phantomjs-1.9.8-linux-x86_64" 
+```
+
+If it was 32 bit:
+```
+export PHANTOM_JS="phantomjs-1.9.8-linux-i686"
+```
+
+If `curl` throws an error about the SSL certificate:
+```
+curl -kL https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-linux-x86_64.tar.bz2 |tar xvjf
+```
+
+Or else, you can try the instructions here: https://gist.github.com/julionc/7476620
 
 ### Windows
 -----------
@@ -129,5 +149,5 @@ After installing, you will need to restart the console.
 ***
 
 #### Q: "DL is deprecated, please use Fiddle"
-The message above may pop up every time you start the console or when running a Rails command. This is not an error. It is just an alert, so there is no need to be concerned. If you want to get rid of it, there are a few suggestions here: http://stackoverflow.com/questions/15590450/ruby-2-0-0p0-irb-warning-dl-is-deprecated-please-use-fiddle/15601984#15601984
+**A:** The message above may pop up every time you start the console or when running a Rails command. This is not an error. It is just an alert, so there is no need to be concerned. If you want to get rid of it, there are a few suggestions here: http://stackoverflow.com/questions/15590450/ruby-2-0-0p0-irb-warning-dl-is-deprecated-please-use-fiddle/15601984#15601984
 ***
