@@ -3,7 +3,7 @@
 ## OSX and Linux
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
 * [How to install PhantomJS on OSX El Capitan?](#q-how-to-install-phantomjs-on-osx-el-capitan)
-* [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating Railsgetting-git-to-work-mac)
+* [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating-railsgetting-git-to-work-mac)
 
 ## Windows
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
