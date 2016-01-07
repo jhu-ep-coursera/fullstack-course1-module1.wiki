@@ -120,6 +120,7 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 * By the end of that line, add a **;** (semi-colon) and past the address of phantomjs
 * Restart your console
 * Open your console again and type `phantomjs -v` to see if everything is OK.
+
 ***
 
 #### Q: How to fix the "TypeError" when starting Rails server?
