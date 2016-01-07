@@ -6,12 +6,13 @@
 * [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating-railsgetting-git-to-work-mac)
 * [How to install PhantomJS? (Linux)](#q-how-to-install-phantomjs-linux)
 
-## Windows
+## Windows 
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
 * [How to fix the "TypeError" when starting Rails server?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
+* [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
 ### OSX and Linux
 -------
