@@ -10,6 +10,7 @@
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
 * [How to fix the "TypeError" when starting Rails server?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
+* ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
 
 ### OSX and Linux
 -------
@@ -124,3 +125,8 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 #### Q: How to fix the "TypeError" when starting Rails server?
 **A:** There is an incompatibility between recent versions of the CoffeeScript gem and Windows 64 bit. To fix it, you need to download and install NodeJS: https://nodejs.org/en/download/
 After installing, you will need to restart the console.
+***
+
+#### Q: "DL is deprecated, please use Fiddle"
+The message above may pop up every time you start the console or when running a Rails command. This is not an error. It is just an alert, so there is no need to be concerned. If you want to get rid of it, there are a few suggestions here: http://stackoverflow.com/questions/15590450/ruby-2-0-0p0-irb-warning-dl-is-deprecated-please-use-fiddle/15601984#15601984
+***
