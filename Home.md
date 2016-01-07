@@ -105,7 +105,9 @@ Or else, you can try the instructions here: https://gist.github.com/julionc/7476
 ### Windows
 -----------
 #### Q: What to do when Rails fails to update?
-**A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. Instructions here:
+**A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. 
+
+Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
 
 Another workaround is to run the following commands:
@@ -138,9 +140,9 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 * Click the Windows key and type "env". Select "Edit the system environment variables"
 * Click 'Environment Variables'
 * On "User variables for \<your-username\>, select "path", click "Edit..." and them click "Edit text..."
-* By the end of that line, add a **;** (semi-colon) and past the address of phantomjs
+* By the end of that line, add a `;` (*semi-colon*) and paste the address of phantomjs
 * Restart your console
-* Open your console again and type `phantomjs -v` to see if everything is OK.
+* Type `phantomjs -v` to see if everything is OK.
 
 ***
 
