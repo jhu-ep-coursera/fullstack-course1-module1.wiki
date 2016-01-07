@@ -3,6 +3,7 @@
 ## OSX and Linux
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
 * [How to install PhantomJS on OSX El Capitan?](#q-how-to-install-phantomjs-on-osx-el-capitan)
+* [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating Railsgetting-git-to-work-mac)
 
 ## Windows
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
@@ -64,7 +65,7 @@ If you do not have NPM: `brew install npm`
 For more information about this issue and other solutions: https://github.com/Homebrew/homebrew/issues/44535
 ***
 
-#### Q: I cannot install rbenv/update Rails/install Git
+#### Q: Problems installing rbenv/updating Rails/getting Git to work (Mac)
 **A:** If you do not have Xcode, you need to install it:
 
 ```
@@ -76,6 +77,7 @@ If you have Xcode and gets an error about the license, you need to accept the te
 ```
 sudo xcodebuild -license
 ```
+***
 
 
 ### Windows
