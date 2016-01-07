@@ -2,7 +2,7 @@ These are the tools that you will need for course one, which are Ruby, Rails, Gi
 
 The first three - Ruby, Rails and Git - can be installed as one single package by going to http://railsinstaller.org. 
 
-If you scroll down the page, you will see that you have the options to install, for Windows and Mac. We will go with Windows, the package that has Ruby 2.1 - and also Rails, Bundler, Git, DevKit and other tools. This version is the latest by the time this instructions are being written. If by the time you download it you find an updated version, you may go with the latest one. 
+If you scroll down the page, you will see that you have the options to install on Windows and Mac. We will go with Windows, the package that has Ruby 2.1 - and also Rails, Bundler, Git, DevKit and other tools. This version is the latest by the time this instructions are being written. If by the time you download it you find an updated version, you may go with the latest one. 
 
 1. Download the Windows package by clicking on Ruby 2.1. Save and complete the installation process, by accepting all the default options. By the end, you should see a directory called `C:\RailsInstaller` 
 
@@ -62,7 +62,7 @@ If you scroll down the page, you will see that you have the options to install, 
 
   **NOTE** that any other environment variable that you need to add during this course, the steps are going to be exactly the same.
 
-8. We need to install Sublime Text, which is a really nice editor to use that will be on Rails. Got to http://sublimetext.com, click in 'Download' and pick the appropriate executable to your system. Save and run. After that, it is ready to use.
+8. We need to install Sublime Text, which is a nice editor to use. Got to http://sublimetext.com, click in 'Download' and pick the appropriate executable to your system. Save and run. After that, it is ready to use.
 
 9. One last step for Windows 64 bits: it is necessary to install NodeJS due to an incompatibility with one of Rails gems. Go to https://nodejs.org and download the installer to your system. Save and run. Node and NPM will be automatically added to the system path.
 
