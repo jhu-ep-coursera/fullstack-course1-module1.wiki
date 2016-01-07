@@ -26,7 +26,7 @@ If the filename exists, you will be editing the existing file; if not, it will c
 **Moving arround:**
 Vi works in two modes: *command* mode and *insert* mode. *Command* mode allows you to move arround.
 
-To enter text, type the command `i` (for *insert*) and you will be able to type text.
+**To enter text**, type the command `i` (for *insert*) and you will be able to type text.
 
 To exit *insert* mode, press **esc** key
 
@@ -64,11 +64,35 @@ If you do not have NPM: `brew install npm`
 For more information about this issue and other solutions: https://github.com/Homebrew/homebrew/issues/44535
 ***
 
+#### Q: I cannot install rbenv/update Rails/install Git
+**A:** If you do not have Xcode, you need to install it:
+
+```
+xcode-select --install
+```
+
+If you have Xcode and gets an error about the license, you need to accept the terms:
+
+```
+sudo xcodebuild -license
+```
+
+
 ### Windows
 -----------
 #### Q: What to do when Rails fails to update?
 **A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
+
+Another workaround is to run the following commands:
+
+```
+gem source -r https://rubygems.org/
+gem source -a http://rubygems.org/
+gem update --system
+
+gem install rails -v 4.2.3
+```
 ***
 
 #### Q: How to solve "No source of timezone data could be found" error?
