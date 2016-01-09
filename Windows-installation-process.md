@@ -62,7 +62,7 @@ If you scroll down the page, you will see that you have the options to install o
 
   **NOTE** that any other environment variable that you need to add during this course, the steps are going to be exactly the same.
 
-8. We need to install Sublime Text, which is a nice editor to use. Got to http://sublimetext.com, click in 'Download' and pick the appropriate executable to your system. Save and run. After that, it is ready to use.
+8. We need to install Sublime Text, which is a nice editor to use. Got to http://sublimetext.com, click in 'Download' and pick the appropriate executable to your system. Save and run. After that, it is ready to use. Free alternative is GitHub Atom Editor(https://atom.io/) and ActiveState Komodo Edit(http://komodoide.com/komodo-edit/).
 
 9. One last step for Windows 64 bits: it is necessary to install NodeJS due to an incompatibility with one of Rails gems. Go to https://nodejs.org and download the installer to your system. Save and run. Node and NPM will be automatically added to the system path.
 
