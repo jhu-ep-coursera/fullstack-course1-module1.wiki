@@ -6,7 +6,7 @@ Cloud9 is a good alternative to create a development environment on your compute
 
 2. Create a new workspace.  (You can use presets for Rails or Ruby On Rails Tutorial)
 
-3. After workspace creation process, you can see Web IDE with bash command line. If you choose Rails preset - you will be ready to start with test Rails project with the name you specified when creating the workspace. [read this manual!](https://docs.c9.io/docs/running-a-rails-app)
+3. After workspace creation process, you can see Web IDE with bash command line. If you choose Rails preset - you will be ready to start with test Rails project inside folder with the name that you specified when creating the workspace. [read this manual!](https://docs.c9.io/docs/running-a-rails-app)
 
 4. You can create a new folder(in the root of workspace folder) for new projects from the context menu of the editor or using the command line.
 
