@@ -1,6 +1,6 @@
 ## Cloud9 - powerful online code editor with a full Ubuntu workspace in the cloud 
 
-Cloud9 is a good alternative to create a working environment on your computer - you can use a virtual Linux environment with the advanced code editor and a Linux command line directly from your browser!
+Cloud9 is a good alternative to create a development environment on your computer - you can use a virtual Linux environment with the advanced code editor and a Linux command line directly from your browser!
 
 1. Follow to the [Cloud9 home page](https://c9.io/) and create a new account. You can use GitHub account for registration.
 
