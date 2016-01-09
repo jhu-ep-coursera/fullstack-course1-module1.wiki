@@ -17,6 +17,9 @@
 ## Multiplatform Web IDE
 * [Cloud9 IDE - advanced code editor and Ubuntu workspace] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Multiplatform-Cloud-IDE-with-Linux-virtual-environment)
 
+## How to use Git and Ruby
+* [Git immersion - web manual] (http://gitimmersion.com/lab_01.html) 
+
 ### OSX and Linux
 -------
 #### Q: How to write, save and quit using vi editor? 
