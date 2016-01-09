@@ -14,6 +14,6 @@ Cloud9 is a good alternative to create a working environment on your computer - 
 
 6. You can install(update) Rails manually "$ gem install rails -v 4.2.3" 
 
-7. If u don't read manual from step 3! :) use "$ rails s -b $IP -p $PORT" for running Rails app!
+7. If you don't read manual from step 3! :) use "$ rails s -b $IP -p $PORT" for running Rails app!
 
 8. That's all folks! :) Happy coding experience! 
