@@ -4,7 +4,7 @@ Cloud9 is a good alternative to create a working environment on your computer - 
 
 1. Follow to the [Cloud9 home page](https://c9.io/) and create a new account. You can use GitHub account for registration.
 
-2. Create a new workspace.  (You can use presets for Rails or Ruby On Rails Tutorial - last one have extra RAM and is is free of charge)
+2. Create a new workspace.  (You can use presets for Rails or Ruby On Rails Tutorial)
 
 3. After workspace creation process, you can see Web IDE with bash command line. If you choose Rails preset - you will be ready to start with test Rails project with the name you specified when creating the workspace. [read this manual!](https://docs.c9.io/docs/running-a-rails-app)
 
