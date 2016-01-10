@@ -10,7 +10,7 @@ Cloud9 is a good alternative to create a development environment on your compute
 
 4. You can create a new folder(in the root of workspace folder) for new projects from the context menu of the editor or using the command line.
 
-5. You have already installed the RMV manager, Ruby 2.2.1 and Git(if you choose one of presets) - you can use this Ruby version or update to the last version "$ rvm install 2.2.4" or "$ rvm install 2.3.0" and after installation process type "$ rvm --default use 2.2.4" or "$ rvm --default use 2.3.0" (It depends on which version you choose)
+5. You have already installed the RVM manager, Ruby 2.2.1 and Git(if you choose one of presets) - you can use this Ruby version or update to the last version "$ rvm install 2.2.4" or "$ rvm install 2.3.0" and after installation process type "$ rvm --default use 2.2.4" or "$ rvm --default use 2.3.0" (It depends on which version you choose)
 
 6. You can install(update) Rails manually "$ gem install rails -v 4.2.3" 
 
