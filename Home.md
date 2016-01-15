@@ -4,13 +4,14 @@
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
 * [How to install PhantomJS on OSX El Capitan?](#q-how-to-install-phantomjs-on-osx-el-capitan)
 * [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating-railsgetting-git-to-work-mac)
+* [Why do I keep getting a message that 'rspec' command is not found?](#q)
 * [How to install PhantomJS? (Linux)](#q-how-to-install-phantomjs-linux)
 
 ## Windows 
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
-* [How to fix the "TypeError" when starting Rails server?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
+* [How to fix the "ExcecJS::ProgramError" when starting Rails server?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
 * [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
@@ -91,6 +92,9 @@ If you have Xcode and gets an error about the license, you need to accept the te
 sudo xcodebuild -license
 ```
 ***
+
+#### Q: Why do I keep getting a message that 'rspec' command is not found?
+**A:** If you are using rbenv, you need to run `rbenv rehash` every time you install a new version of Ruby or a gem that will provide commands, like `rspec`.
 
 #### Q: How to install PhantomJS? (Linux)
 **A:** If the error is when adding PhantomJS to path, please check which version you downloaded.
