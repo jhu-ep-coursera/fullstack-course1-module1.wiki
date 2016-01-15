@@ -150,7 +150,7 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 ***
 
 #### Q: How to add PhantomJS to PATH?
-**A:** After downloading [PhantomJS](http://phantomjs.org/download.html), extract the files to a directory that you will remember. 
+**A:** After downloading [PhantomJS](http://phantomjs.org/download.html), extract the files to a directory that you will remember. Make sure that you choose a directory that has no space on its name. 
 * Open `phantomjs-2.0.0-windows` directory and navigate to `bin`, inside which you will find `phantomjs.exe`. 
 * Right click on the address bar and copy the address as text. If you extracted the files to `C`, for instance, the address will be `C:\phantomjs-2.0.0-windows\bin`
 * Click the Windows key and type "env". Select "Edit the system environment variables"
