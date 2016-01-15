@@ -4,7 +4,7 @@
 * [How to write, save and quit using vi editor?](#q-how-to-write-save-and-quit-using-vi-editor)
 * [How to install PhantomJS on OSX El Capitan?](#q-how-to-install-phantomjs-on-osx-el-capitan)
 * [Problems installing rbenv/updating Rails/getting Git to work (Mac)](#q-problems-installing-rbenvupdating-railsgetting-git-to-work-mac)
-* [Why do I keep getting a message that 'rspec' command is not found?](#q)
+* [Why do I keep getting a message that 'rspec' command is not found?](#q-why-do-i-keep-getting-a-message-that-rspec-command-is-not-found)
 * [How to install PhantomJS? (Linux)](#q-how-to-install-phantomjs-linux)
 
 ## Windows 
@@ -95,6 +95,7 @@ sudo xcodebuild -license
 
 #### Q: Why do I keep getting a message that 'rspec' command is not found?
 **A:** If you are using rbenv, you need to run `rbenv rehash` every time you install a new version of Ruby or a gem that will provide commands, like `rspec`.
+***
 
 #### Q: How to install PhantomJS? (Linux)
 **A:** If the error is when adding PhantomJS to path, please check which version you downloaded.
