@@ -162,7 +162,7 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 
 ***
 
-#### Q: How to fix the "TypeError" when starting Rails server?
+#### Q: How to fix the "ExecJS::ProgramError"?
 **A:** There is an incompatibility between recent versions of the CoffeeScript gem and Windows 64 bit. To fix it, you need to download and install NodeJS: https://nodejs.org/en/download/
 After installing, you will need to restart the console.
 ***
