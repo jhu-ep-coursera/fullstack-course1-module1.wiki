@@ -11,7 +11,7 @@
 * [What to do when Rails fails to update?](#q-what-to-do-when-rails-fails-to-update)
 * [How to solve "No source of timezone data could be found" error?](#q-how-to-solve-no-source-of-timezone-data-could-be-found-error)
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
-* [How to fix the "ExecJS::ProgramError"?](#q-how-to-fix-the-typeerror-when-starting-rails-server)
+* [How to fix the "ExecJS::ProgramError"?](#q-how-to-fix-the-execjsprogramerror)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
 * [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
