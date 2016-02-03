@@ -13,6 +13,7 @@
 * [How to add PhantomJS to PATH?](#q-how-to-add-phantomjs-to-path)
 * [How to fix the "ExecJS::ProgramError"?](#q-how-to-fix-the-execjsprogramerror)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
+* [How to resolve "CP850 Encoding Undefined Conversion Error"](#q-how-to-resolve-cp850-encoding-undefined-conversion-error)
 * [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
 ## Multiplatform Web IDE
@@ -169,4 +170,35 @@ After installing, you will need to restart the console.
 
 #### Q: "DL is deprecated, please use Fiddle"
 **A:** The message above may pop up every time you start the console or when running a Rails command. This is not an error. It is just an alert, so there is no need to be concerned. If you want to get rid of it, there are a few suggestions here: http://stackoverflow.com/questions/15590450/ruby-2-0-0p0-irb-warning-dl-is-deprecated-please-use-fiddle/15601984#15601984
+***
+
+#### Q: How to resolve "CP850 Encoding Undefined Conversion Error"
+```shell
+C:\>gem install rails -v 4.2.3
+...
+ERROR: While executing gem ... (Encoding::UndefinedConversionError)
+
+U+2019 to CP850 in conversion from UTF-16LE to UTF-8 to CP850
+```
+**A:** On windows, which is using other than US-English, this error may prevent you from installing gems.
+
+Follow these steps to resolve the encoding issue:
+
+1. Run the following command in windows command prompt (as administrator).
+  ```shell
+  C:\>chcp 1252
+  ```
+
+2. Edit the file `C:\RailsInstaller\Ruby2.1.0\lib\ruby\2.1.0\win32\registry.rb`
+
+  Comment Line # 70 and replace as shown below:
+  ```ruby
+  #LOCALE = Encoding.find(Encoding.locale_charmap)
+  LOCALE = Encoding::UTF_8
+  ```
+
+3. Close all windows command prompts and open a new prompt. Then run the gem install command again.
+  ```shell
+  C:\>gem install rails -v 4.2.3
+  ```
 ***
