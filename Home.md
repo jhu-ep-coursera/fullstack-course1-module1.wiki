@@ -95,7 +95,7 @@ sudo xcodebuild -license
 ***
 
 #### Q: Why do I keep getting a message that 'rspec' command is not found?
-**A:** If you are using rbenv, you need to run `rbenv rehash` every time you install a new version of Ruby or a gem that will provide commands, like `rspec`.
+**A:** If you are using rbenv, you need to run `rbenv rehash` every time you install a new version of Ruby or a gem that will provide commands, like `rspec`. (https://github.com/rbenv/rbenv#rbenv-rehash)
 ***
 
 #### Q: How to install PhantomJS? (Linux)
