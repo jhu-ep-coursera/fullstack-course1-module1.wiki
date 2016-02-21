@@ -14,7 +14,7 @@
 * [How to fix the "ExecJS::ProgramError"?](#q-how-to-fix-the-execjsprogramerror)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
 * [How to resolve "CP850 Encoding Undefined Conversion Error"](#q-how-to-resolve-cp850-encoding-undefined-conversion-error)
-* [Why do I get a message that the 'The system cannot find specified path' when I check the Rails version?](l#q-why-do-i-get-a-message-that-the-the-system-cannot-find-specified-path-when-i-check-the-rails-version)
+* [Why do I get a message that the 'The system cannot find specified path' when I check the Rails version?](#q-why-do-i-get-a-message-that-the-the-system-cannot-find-specified-path-when-i-check-the-rails-version)
 * [I get an `ArgumentError` and a `NoMethodError` when I try to install Rails](#q-i-get-an-argumenterror-and-a-nomethoderror-when-i-try-to-install-rails)
 * [How to fix the `BuildError` when creating a new Rails app?](#q-how-to-fix-the-builderror-when-creating-a-new-rails-app)
 * [Why I cannot see the Rails welcome page?](#q-why-i-cannot-see-the-rails-welcome-page)
