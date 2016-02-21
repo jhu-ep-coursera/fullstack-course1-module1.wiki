@@ -14,6 +14,11 @@
 * [How to fix the "ExecJS::ProgramError"?](#q-how-to-fix-the-execjsprogramerror)
 * ["DL is deprecated, please use Fiddle"](#q-dl-is-deprecated-please-use-fiddle)
 * [How to resolve "CP850 Encoding Undefined Conversion Error"](#q-how-to-resolve-cp850-encoding-undefined-conversion-error)
+* [Why do I get a message that the 'The system cannot find specified path' when I check the Rails version?](l#q-why-do-i-get-a-message-that-the-the-system-cannot-find-specified-path-when-i-check-the-rails-version)
+* [I get an `ArgumentError` and a `NoMethodError` when I try to install Rails](#q-i-get-an-argumenterror-and-a-nomethoderror-when-i-try-to-install-rails)
+* [How to fix the `BuildError` when creating a new Rails app?](#q-how-to-fix-the-builderror-when-creating-a-new-rails-app)
+* [Why I cannot see the Rails welcome page?](#q-why-i-cannot-see-the-rails-welcome-page)
+* [I'm getting a message that says, 'Checksum of /versions does not match' when I start Rails server](#q-im-getting-a-message-that-says-checksum-of-versions-does-not-match-when-i-start-rails-server)
 * [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
 ## Multiplatform Web IDE
@@ -202,3 +207,62 @@ Follow these steps to resolve the encoding issue:
   C:\>gem install rails -v 4.2.3
   ```
 ***
+
+### Q: Why do I get a message that the 'The system cannot find specified path' when I check the Rails version?
+**A:** There are a few reasons for that error. The first thing to try in order to fix it is to install Rails:
+
+```shell
+gem install rails -v 4.2.3
+```
+
+If after installing Rails you still get the message, it might be the case that you will have to manually initialize the DevKit. 
+
+From your console, `cd` into the DevKit directory (it will be inside RailsInstaller folder). Then, run the following commands:
+
+```shell
+ruby dk.rb init
+ruby dk.rb install
+```
+
+In case you get a message asking you to edit the `config.yml` file, open it and make sure that it looks like the following:
+
+```ruby
+(...)
+# Example:
+#
+# ---
+# - C:/ruby19trunk
+# - C:/ruby192dev
+#
+---
+- C:\RailsInstaller\Ruby2.2.0 # it can be different on your computer
+                              # but make sure it points to the Ruby directory
+                              # inside RailsInstaller
+```
+
+After editing the `config.yml`, run `ruby dk.rb install` again. 
+
+If you still get the same message, it might be the case that you are using [Cygwin](https://www.cygwin.com/). If so, try using the Git Bash as you main console. 
+***
+
+### Q: I get an `ArgumentError` and a `NoMethodError` when I try to install Rails
+**A:** Please follow the instructions [here](#q-how-to-resolve-cp850-encoding-undefined-conversion-error)
+***
+
+### Q: How to fix the `BuildError` when creating a new Rails app?
+**A:** Run `gem update --system`. Then check the version you have (`gem -v`). You will probably have the `2.5.2` and it should work OK. If not, downgrade it to `2.3` (`gem update --system 2.3.0`)
+***
+
+### Q: Why I cannot see the Rails welcome page?
+**A:** Start Rails server (`rails s`) and navigate to `http://localhost:3000`. If you see an error (`AbstractController::Helpers::MissingHelperError`), it might be related to a [case sensitivity issue](https://github.com/rails/rails/issues/18660).
+
+
+If you created you app inside a folder that has a capitalized name (it is the case if you are using the `Sites` directory created by RailsInstaller), you will have to change its name. Note that if you only change it to `sites`, the problem will come back after you restart your computer. The best way to fix it is changing the name of the folder. 
+***
+
+### Q: I'm getting a message that says, 'Checksum of /versions does not match' when I start Rails server
+**A:** First, run `gem unistall bundler`. If you are unable to do it, add `--force` to the end of that command. Then, reinstall Bundler: `gem install bundler`. You can check the new version:
+```shell
+bundler -v
+=> Bundler version 1.11.2
+```
