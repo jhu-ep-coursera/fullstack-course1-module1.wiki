@@ -1,4 +1,4 @@
-**NOTE:** This instructions are related to the RailsInstaller that comes with Ruby 2.1 and Rails 4.2. If you are using the most recent version, there are different steps you will have to take. Please refer to the Wiki homepage for questions related to the installation. 
+**NOTE:** This instructions are related to the RailsInstaller that comes with Ruby 2.1 and Rails 4.2. If you are using the most recent version (with Ruby 2.2), there are different steps you will have to take. Please refer to the Wiki homepage for questions related to the installation. 
 ***
 
 These are the tools that you will need for course one, which are Ruby, Rails, Git, PhantomJS and Sublime Text. 
