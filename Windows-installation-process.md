@@ -1,8 +1,11 @@
+**NOTE:** This instructions are related to the RailsInstaller that use Ruby 2.1 and 4.2. If you are using the most recent version, there are different steps you will have to take. Please refer to the Wiki homepage for questions related to the installation. 
+***
+
 These are the tools that you will need for course one, which are Ruby, Rails, Git, PhantomJS and Sublime Text. 
 
 The first three - Ruby, Rails and Git - can be installed as one single package by going to http://railsinstaller.org. 
 
-If you scroll down the page, you will see that you have the options to install on Windows and Mac. We will go with Windows, the package that has Ruby 2.1 - and also Rails, Bundler, Git, DevKit and other tools. This version is the latest by the time this instructions are being written. If by the time you download it you find an updated version, you may go with the latest one. 
+If you scroll down the page, you will see that you have the options to install on Windows and Mac. We will go with Windows, the package that has Ruby 2.1 - and also Rails, Bundler, Git, DevKit and other tools. 
 
 1. Download the Windows package by clicking on Ruby 2.1. Save and complete the installation process, by accepting all the default options. By the end, you should see a directory called `C:\RailsInstaller` 
 
