@@ -19,6 +19,7 @@
 * [How to fix the `BuildError` when creating a new Rails app?](#q-how-to-fix-the-builderror-when-creating-a-new-rails-app)
 * [Why I cannot see the Rails welcome page?](#q-why-i-cannot-see-the-rails-welcome-page)
 * [I'm getting a message that says, 'Checksum of /versions does not match' when I start Rails server](#q-im-getting-a-message-that-says-checksum-of-versions-does-not-match-when-i-start-rails-server)
+* [How to downgrade Rails?](#q-how-to-downgrade-rails)
 * [Complete installation instructions] (https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Windows-installation-process)
 
 ## Multiplatform Web IDE
@@ -265,4 +266,22 @@ If you created you app inside a folder that has a capitalized name (it is the ca
 ```shell
 bundler -v
 => Bundler version 1.11.2
+```
+***
+
+### Q: How to downgrade Rails?
+**A:** For the course, it is ideal that you use Rails 4.2.3, because it is the version used by the grader. You can uninstall other versions of Rails by running 
+```
+gem uninstall rails
+gem uninstall railties
+```
+An them install the version you will need:
+```
+gem install rails -v 4.2.3
+```
+
+If you have the multiple versions of rails installed, just add the version to the end of the command:
+```
+gem uninstall rails -v 4.2.5.1 # uninstall version 4.2.5.1
+gem uninstall railties -v 4.2.5.1
 ```
