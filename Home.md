@@ -270,7 +270,7 @@ bundler -v
 ***
 
 ### Q: How to downgrade Rails?
-**A:** For the course, it is ideal that you use Rails 4.2.3, because it is the version used by the grader. You can uninstall other versions of Rails by running 
+**A:** For the course, it is ideal that you use Rails 4.2.3, because it is the version used by the grader. You can uninstall Rails by running 
 ```
 gem uninstall rails
 gem uninstall railties
@@ -280,7 +280,7 @@ An them install the version you will need:
 gem install rails -v 4.2.3
 ```
 
-If you have the multiple versions of rails installed, just add the version to the end of the command:
+If you have the multiple versions of rails installed, just add the version that you want to uninstall to the end of the command:
 ```
 gem uninstall rails -v 4.2.5.1 # uninstall version 4.2.5.1
 gem uninstall railties -v 4.2.5.1
