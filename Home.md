@@ -285,3 +285,14 @@ If you have multiple versions of Rails installed, just add the version that you 
 gem uninstall rails -v 4.2.5.1    # uninstall version 4.2.5.1
 gem uninstall railties -v 4.2.5.1
 ```
+
+### Q: I ran `rails new test_install` but got message saying Could not verify the SSL certificate...There is a chance you are experiencing a man-in-the-middle attack, but most likely your system doesn't have the CA certificate...
+**A:** This happens during the `bundle install` command that gets automatically called by the `rails new` command. At this stage, rails should have already created the folder structure and files that you need for the new project. So now, all you need is to edit the Gemfile inside test_install directory and at the top of the file, change the line from
+
+```source 'https://rubygems.org'```
+
+to 
+
+```source 'http://rubygems.org'``` 
+
+After you make this change and save the file. Go back to the command line and run `bundle install'.
