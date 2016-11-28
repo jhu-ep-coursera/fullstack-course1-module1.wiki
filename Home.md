@@ -131,7 +131,7 @@ Or else, you can try the instructions here: https://gist.github.com/julionc/7476
 **A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. 
 
 Instructions here:
-[Workaround RubyGems' SSL errors on Ruby for Windows](https://gist.github.com/luislavena/f064211759ee0f806c88)
+[Workaround RubyGems' SSL errors on Ruby for Windows](http://guides.rubygems.org/ssl-certificate-update/#background)
 
 Another workaround is to run the following commands:
 
