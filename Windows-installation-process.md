@@ -38,7 +38,8 @@ If you scroll down the page, you will see that you have the options to install o
   gem install rails -v 4.2.3
   ```
 
-  You can also install the SSL certificate following the instructions here: https://gist.github.com/luislavena/f064211759ee0f806c88
+  You can also install the SSL certificate following the instructions here: 
+http://guides.rubygems.org/ssl-certificate-update/#installing-using-update-packages
 
   Check if Rails installation went through:
   ```
