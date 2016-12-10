@@ -166,6 +166,7 @@ More information about this issue: https://github.com/tzinfo/tzinfo/wiki/Resolvi
 * By the end of that line, add a `;` (*semi-colon*) and paste the address of phantomjs
 * Restart your console
 * Type `phantomjs -v` to see if everything is OK.
+* WARNING: Please do not add phantomjs-2.0.0-windows folder under another folder with spaces in the name. "C:\Program Files\" is a great example. There is currently a known bug for it. 
 
 ***
 
