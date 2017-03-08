@@ -128,7 +128,7 @@ Or else, you can try the instructions here: https://gist.github.com/julionc/7476
 ### Windows
 -----------
 #### Q: What to do when Rails fails to update?
-**A:** If you encountered an error when you ran the command `gem install rails -v 4.2.3`, you will need to download the SSL certificate. 
+**A:** If you encountered an error when you ran the command `gem install rails -v 4.2.8`, you will need to download the SSL certificate. 
 
 Instructions here:
 [Workaround RubyGems' SSL errors on Ruby for Windows](http://guides.rubygems.org/ssl-certificate-update/#background)
@@ -140,7 +140,7 @@ gem source -r https://rubygems.org/
 gem source -a http://rubygems.org/
 gem update --system
 
-gem install rails -v 4.2.3
+gem install rails -v 4.2.8
 ```
 ***
 
@@ -206,7 +206,7 @@ Follow these steps to resolve the encoding issue:
 
 3. Close all windows command prompts and open a new prompt. Then run the gem install command again.
   ```shell
-  C:\>gem install rails -v 4.2.3
+  C:\>gem install rails -v 4.2.8
   ```
 ***
 
@@ -214,7 +214,7 @@ Follow these steps to resolve the encoding issue:
 **A:** There are a few reasons for that error. The first thing to try in order to fix it is to install Rails:
 
 ```shell
-gem install rails -v 4.2.3
+gem install rails -v 4.2.8
 ```
 
 If after installing Rails you still get the message, it might be the case that you will have to manually initialize the DevKit. 
@@ -271,14 +271,14 @@ bundler -v
 ***
 
 ### Q: How to downgrade Rails?
-**A:** For the course, it is ideal that you use Rails 4.2.3, because it is the version used by the grader. You can uninstall Rails by running 
+**A:** For the course, it is ideal that you use Rails 4.2.8, because it is the version used by the grader. You can uninstall Rails by running 
 ```
 gem uninstall rails
 gem uninstall railties
 ```
 An them install the version you will need:
 ```
-gem install rails -v 4.2.3
+gem install rails -v 4.2.8
 ```
 
 If you have multiple versions of Rails installed, just add the version that you want to uninstall to the end of the command:
