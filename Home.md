@@ -181,7 +181,7 @@ After installing, you will need to restart your computer.
 
 #### Q: How to resolve "CP850 Encoding Undefined Conversion Error"
 ```shell
-C:\>gem install rails -v 4.2.3
+C:\>gem install rails -v 4.2.8
 ...
 ERROR: While executing gem ... (Encoding::UndefinedConversionError)
 
