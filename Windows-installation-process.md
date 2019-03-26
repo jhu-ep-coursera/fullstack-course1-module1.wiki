@@ -76,6 +76,18 @@ http://guides.rubygems.org/ssl-certificate-update/#installing-using-update-packa
     rails new test_install
     ```
 
+  * Update your Gemfile to say 
+
+     ```
+     gem 'sqlite3', '1.3.13'
+     ```
+     instead of just
+     ```
+     gem 'sqlite'
+     ```
+
+     Then, run `bundle update`.
+
   * After that, start the Rails server:
   ```
   rails s
